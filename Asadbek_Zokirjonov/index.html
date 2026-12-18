@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="uz" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Qo‘qon universiteti Andijon filiali — abituriyentlar uchun qabul jarayoni veb-sayti. Yo‘nalishlar bilan tanishing va onlayn ro‘yxatdan o‘ting." />
+  <meta name="author" content="Zokirjonov Asadbek" />
+  <meta name="theme-color" content="#651526" />
+
+  <title>Qo‘qon universiteti Andijon filiali — Qabul jarayoni</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Prioritise the hero background for a faster largest-contentful-paint -->
+  <link rel="preload" as="image" href="assets/images/hero-campus.jpg" fetchpriority="high" />
+
+  <!-- Typography: Fraunces for editorial headings, Inter for interface text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@300..700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Set the JS flag before paint so reveal animations never cause a flash -->
+  <script>
+    document.documentElement.classList.replace('no-js', 'js');
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Asosiy mazmunga o‘tish</a>
+
+  <!-- ============================================================
+       HEADER / NAVBAR
+  ============================================================= -->
+  <header class="site-header" id="top" data-header>
+    <div class="container header__inner">
+      <!-- Brand / logo -->
+      <a class="brand" href="#home" aria-label="Qo‘qon universiteti Andijon filiali — bosh sahifa">
+        <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <path class="brand__shield" d="M24 2.75 43.25 9.7v13.1c0 10.6-7.9 18.5-19.25 22.45C12.65 41.3 4.75 33.4 4.75 22.8V9.7L24 2.75Z" fill="currentColor" />
+          <path class="brand__star" d="m24 12.3 2.76 5.6 6.18.9-4.47 4.36 1.06 6.16L24 26.4l-5.53 2.92 1.06-6.16-4.47-4.36 6.18-.9L24 12.3Z" fill="#D9B26A" />
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">Qo‘qon universiteti</span>
+          <span class="brand__sub">Andijon filiali</span>
+        </span>
+      </a>
+
+      <!-- Asosiy menyu -->
+      <nav class="primary-nav" id="primary-nav" aria-label="Asosiy menyu" data-nav>
+        <ul class="primary-nav__list">
+          <li><a class="nav-link is-active" href="#home" aria-current="page">Bosh sahifa</a></li>
+          <li><a class="nav-link" href="#about">Biz haqimizda</a></li>
+          <li><a class="nav-link" href="#universities">Yo‘nalishlar</a></li>
+          <li><a class="nav-link" href="#register">Ro‘yxatdan o‘tish</a></li>
+        </ul>
+
+        <!-- Duplicated CTA for the mobile menu -->
+        <a class="btn btn--primary nav-cta" href="#register">
+          Ro‘yxatdan o‘tish
+          <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--primary btn--sm header__cta" href="#register">
+          Ro‘yxatdan o‘tish
+          <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+
+        <!-- Mobile menu toggle -->
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menyuni ochish" data-nav-toggle>
+          <span class="nav-toggle__bars" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================
+         HERO
+    ============================================================= -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow eyebrow--light hero__eyebrow">
+            <span class="eyebrow__line" aria-hidden="true"></span>
+            Qabul davom etmoqda · 2026/2027 o‘quv yili
+          </p>
+
+          <h1 class="hero__title" id="hero-title">
+            Qo‘qon universiteti Andijon filialiga <em>qabul</em> — kelajagingizni biz bilan boshlang
+          </h1>
+
+          <p class="hero__lead">
+            Andijon shahridagi zamonaviy kampusda tahsil oling. Malakali o‘qituvchilardan bilim oling, yangi do‘stlar orttiring va o‘z kelajagingizni quring.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="#register">
+              Ro‘yxatdan o‘tish
+              <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a class="btn btn--ghost" href="#universities">Yo‘nalishlarni ko‘rish</a>
+          </div>
+
+          <ul class="hero__meta" aria-label="Qabul afzalliklari">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Zamonaviy ta’lim dasturlari
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Grant va stipendiya imkoniyatlari
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Floating highlight card -->
+      <aside class="hero__badge" aria-label="Universitet haqida">
+        <span class="hero__badge-kicker">Talabalar jamoasi</span>
+        <strong class="hero__badge-value">3000<span>+</span></strong>
+        <span class="hero__badge-copy">Talaba bir kampusda ta’lim olmoqda</span>
+      </aside>
+
+      <a class="hero__scroll" href="#about" aria-label="Universitet haqida bilish uchun pastga">
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+        <span>Batafsil</span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         COMMITMENT / ABOUT
+    ============================================================= -->
+    <section class="section commitment" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="commitment__grid">
+          <!-- Image composition -->
+          <div class="commitment__media reveal">
+            <div class="commitment__frame">
+              <img
+                src="assets/images/students.jpg"
+                alt="Talabalar kampusda birgalikda loyiha ustida ishlamoqda"
+                width="1200"
+                height="1500"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="commitment__badge">
+              <svg class="commitment__badge-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <path d="M24 2.75 43.25 9.7v13.1c0 10.6-7.9 18.5-19.25 22.45C12.65 41.3 4.75 33.4 4.75 22.8V9.7L24 2.75Z" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="m24 13.5 2.3 4.7 5.2.76-3.75 3.65.88 5.15L24 25.34l-4.63 2.42.88-5.15-3.75-3.65 5.2-.76L24 13.5Z" fill="currentColor" />
+              </svg>
+              <span class="commitment__badge-text">
+                <strong>Zamonaviy ta’lim</strong>
+                Sifatli bilim va tajriba
+              </span>
+            </div>
+
+            <span class="commitment__dots" aria-hidden="true"></span>
+          </div>
+
+          <!-- Copy + statistics -->
+          <div class="commitment__content">
+            <p class="eyebrow reveal">
+              <span class="eyebrow__line" aria-hidden="true"></span>
+              Bizning maqsadimiz
+            </p>
+
+            <h2 class="section-title reveal" id="about-title">
+              Universitetning <em>sifatli ta’lim</em> borasidagi maqsadi
+            </h2>
+
+            <p class="section-copy reveal">
+              Qo‘qon universiteti Andijon filialida sifatli ta’lim — va’da emas, har kungi amaliyotdir. Nazariy bilimlar amaliy mashg‘ulotlar bilan uyg‘unlashadi, zamonaviy laboratoriya va tajribali professor-o‘qituvchilar har bir talabaning muvaffaqiyati uchun xizmat qiladi.
+            </p>
+
+            <p class="section-copy reveal">
+              Birinchi semestrdanoq real loyihalar ustida ishlaysiz, o‘z sohangizda tajriba orttirasiz va kelajakda yetuk mutaxassis bo‘lib yetishasiz.
+            </p>
+
+            <a class="link-arrow reveal" href="#universities">
+              Yo‘nalishlarimiz bilan tanishing
+              <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+
+            <!-- Animated key statistics -->
+            <dl class="stats-grid" aria-label="Universitet statistikasi">
+              <div class="stat reveal">
+                <dt class="stat__label">Yo‘nalishlar</dt>
+                <dd class="stat__value" data-counter data-target="30" data-suffix="+">30+</dd>
+              </div>
+              <div class="stat reveal">
+                <dt class="stat__label">Loyihalar</dt>
+                <dd class="stat__value" data-counter data-target="10" data-suffix="+">10+</dd>
+              </div>
+              <div class="stat reveal">
+                <dt class="stat__label">Tillar</dt>
+                <dd class="stat__value" data-counter data-target="40" data-suffix="+">40+</dd>
+              </div>
+              <div class="stat reveal">
+                <dt class="stat__label">O‘qituvchilar</dt>
+                <dd class="stat__value" data-counter data-target="1000" data-suffix="+">1000+</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ACADEMIC OFFERINGS
+    ============================================================= -->
+    <section class="section academics" id="universities" aria-labelledby="academics-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title">
+            <p class="eyebrow reveal">
+              <span class="eyebrow__line" aria-hidden="true"></span>
+              Fakultetlar va yo‘nalishlar
+            </p>
+            <h2 class="section-title reveal" id="academics-title">
+              Bizning <em>ta’lim yo‘nalishlari</em> bilan tanishing
+            </h2>
+          </div>
+
+          <div class="section-head__aside reveal">
+            <p>
+              Kelajakka yo‘naltirilgan oltita yo‘nalish. Qiziqishingizni kasbga aylantiradigan yo‘nalishni toping.
+            </p>
+            <a class="btn btn--primary btn--sm" href="#register">
+              Ro‘yxatdan o‘tish
+              <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="academic-grid">
+          <!-- Engineering -->
+          <article class="academic-card reveal">
+            <div class="academic-card__top">
+              <span class="academic-card__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="academic-card__index" aria-hidden="true">01</span>
+            </div>
+            <h3 class="academic-card__title">Muhandislik</h3>
+            <p class="academic-card__copy">
+              Qurilish, kompyuter, elektr va mexanika muhandisligi bo‘yicha zamonaviy laboratoriyalarda kelajakni loyihalang.
+            </p>
+            <a class="academic-card__link" href="#register">
+              Ro‘yxatdan o‘tish
+              <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+
+          <!-- Psychology -->
+          <article class="academic-card reveal">
+            <div class="academic-card__top">
+              <span class="academic-card__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                  <path d="M12 5v13M9 9h.01M15 9h.01" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="academic-card__index" aria-hidden="true">02</span>
+            </div>
+            <h3 class="academic-card__title">Psixologiya</h3>
+            <p class="academic-card__copy">
+              Inson ongini ilmiy asoslangan o‘qish, nazoratdagi amaliyot va jamoaviy tadqiqotlar orqali o‘rganing.
+            </p>
+            <a class="academic-card__link" href="#register">
+              Ro‘yxatdan o‘tish
+              <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+
+          <!-- Fine Arts -->
+          <article class="academic-card reveal">
+            <div class="academic-card__top">
+              <span class="academic-card__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                  <circle cx="7.5" cy="10.5" r="1" fill="currentColor" />
+                  <circle cx="10" cy="6.5" r="1" fill="currentColor" />
+                  <circle cx="14.5" cy="6.5" r="1" fill="currentColor" />
+                  <circle cx="17.5" cy="10" r="1" fill="currentColor" />
+                </svg>
+              </span>
+              <span class="academic-card__index" aria-hidden="true">03</span>
+            </div>
+            <h3 class="academic-card__title">Tasviriy san’at</h3>
+            <p class="academic-card__copy">
+              Ochiq studiyalar va ko‘rgazma maydonlarida ijodiy qobiliyatingizni rivojlantiring.
+            </p>
+            <a class="academic-card__link" href="#register">
+              Ro‘yxatdan o‘tish
+              <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+
+          <!-- Language -->
+          <article class="academic-card reveal">
+            <div class="academic-card__top">
+              <span class="academic-card__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="academic-card__index" aria-hidden="true">04</span>
+            </div>
+            <h3 class="academic-card__title">Til va adabiyot</h3>
+            <p class="academic-card__copy">
+              Ingliz, rus va boshqa tillarni zamonaviy dasturlar asosida o‘rganing va xalqaro kareraga tayyorlaning.
+            </p>
+            <a class="academic-card__link" href="#register">
+              Ro‘yxatdan o‘tish
+              <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+
+          <!-- Accountancy -->
+          <article class="academic-card reveal">
+            <div class="academic-card__top">
+              <span class="academic-card__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="4" y="2" width="16" height="20" rx="2" fill="none" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M8 6h8M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <span class="academic-card__index" aria-hidden="true">05</span>
+            </div>
+            <h3 class="academic-card__title">Buxgalteriya hisobi</h3>
+            <p class="academic-card__copy">
+              Moliyaviy bilimlarni kasbiy sertifikatlar, tahlil va real amaliy misollar bilan oshiring.
+            </p>
+            <a class="academic-card__link" href="#register">
+              Ro‘yxatdan o‘tish
+              <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+
+          <!-- Science -->
+          <article class="academic-card reveal">
+            <div class="academic-card__top">
+              <span class="academic-card__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M10 2v6.6L4.6 18a2.4 2.4 0 0 0 2 3.7h10.8a2.4 2.4 0 0 0 2-3.7L14 8.6V2M8.5 2h7M7.4 15h9.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="10" cy="18" r=".9" fill="currentColor" />
+                  <circle cx="14" cy="17" r=".7" fill="currentColor" />
+                </svg>
+              </span>
+              <span class="academic-card__index" aria-hidden="true">06</span>
+            </div>
+            <h3 class="academic-card__title">Fan va texnologiya</h3>
+            <p class="academic-card__copy">
+              Biologiya, kimyo, matematika va ekologiya bo‘yicha ertangi kun savollarini o‘rganing.
+            </p>
+            <a class="academic-card__link" href="#register">
+              Ro‘yxatdan o‘tish
+              <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS
+    ============================================================= -->
+    <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
+      <span class="testimonials__watermark" aria-hidden="true">&ldquo;</span>
+
+      <div class="container">
+        <div class="testimonials__head">
+          <div>
+            <p class="eyebrow eyebrow--light reveal">
+              <span class="eyebrow__line" aria-hidden="true"></span>
+              Talabalar fikri
+            </p>
+            <h2 class="section-title section-title--light reveal" id="testimonials-title">
+              Talabalarimiz <em>nima deydi?</em>
+            </h2>
+          </div>
+
+          <div class="testimonials__controls reveal" role="group" aria-label="Fikrlar navigatsiyasi">
+            <button class="slider-arrow" type="button" aria-label="Oldingi fikrlar" data-slider-prev>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button class="slider-arrow" type="button" aria-label="Keyingi fikrlar" data-slider-next>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="testimonial-slider"
+          role="group"
+          aria-roledescription="carousel"
+          aria-label="Talabalar fikrlari"
+          data-testimonial-slider
+        >
+          <div class="testimonial-slider__viewport">
+            <div class="testimonial-track" data-slider-track>
+              <!-- Testimonial 1 -->
+              <article class="testimonial-card">
+                <div class="testimonial-card__top">
+                  <span class="testimonial-card__mark" aria-hidden="true">&ldquo;</span>
+                  <div class="stars" role="img" aria-label="5 yulduzdan 5 baho">
+                    <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+                  </div>
+                </div>
+                <blockquote class="testimonial-card__quote">
+                  Laboratoriyalar zamonaviy, o‘qituvchilar esa kelajagingiz uchun chin dildan qayg‘uradi. Bu yerga talaba bo‘lib keldim, kasbga tayyor bo‘lib chiqaman.
+                </blockquote>
+                <footer class="testimonial-card__person">
+                  <img src="assets/images/avatar-1.jpg" alt="" width="96" height="96" />
+                  <div>
+                    <cite class="testimonial-card__name">Dilshod A.</cite>
+                    <span class="testimonial-card__programme">Muhandislik</span>
+                  </div>
+                </footer>
+              </article>
+
+              <!-- Testimonial 2 -->
+              <article class="testimonial-card">
+                <div class="testimonial-card__top">
+                  <span class="testimonial-card__mark" aria-hidden="true">&ldquo;</span>
+                  <div class="stars" role="img" aria-label="5 yulduzdan 5 baho">
+                    <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+                  </div>
+                </div>
+                <blockquote class="testimonial-card__quote">
+                  Birinchi kundanoq o‘zimni uydagidek his qildim. Do‘stona muhit ufqimni kengaytirdi, fakultet esa yo‘nalishimni topishga yordam berdi.
+                </blockquote>
+                <footer class="testimonial-card__person">
+                  <img src="assets/images/avatar-2.jpg" alt="" width="96" height="96" />
+                  <div>
+                    <cite class="testimonial-card__name">Madina R.</cite>
+                    <span class="testimonial-card__programme">Psixologiya</span>
+                  </div>
+                </footer>
+              </article>
+
+              <!-- Testimonial 3 -->
+              <article class="testimonial-card">
+                <div class="testimonial-card__top">
+                  <span class="testimonial-card__mark" aria-hidden="true">&ldquo;</span>
+                  <div class="stars" role="img" aria-label="5 yulduzdan 5 baho">
+                    <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+                  </div>
+                </div>
+                <blockquote class="testimonial-card__quote">
+                  Kichik guruhlar, real loyihalar va doimo yordam beradigan jamoa. Amaliyotim doimiy ish taklifiga aylandi.
+                </blockquote>
+                <footer class="testimonial-card__person">
+                  <img src="assets/images/avatar-3.jpg" alt="" width="96" height="96" />
+                  <div>
+                    <cite class="testimonial-card__name">Jasur O.</cite>
+                    <span class="testimonial-card__programme">Buxgalteriya hisobi</span>
+                  </div>
+                </footer>
+              </article>
+
+              <!-- Testimonial 4 -->
+              <article class="testimonial-card">
+                <div class="testimonial-card__top">
+                  <span class="testimonial-card__mark" aria-hidden="true">&ldquo;</span>
+                  <div class="stars" role="img" aria-label="5 yulduzdan 5 baho">
+                    <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+                  </div>
+                </div>
+                <blockquote class="testimonial-card__quote">
+                  Studiyalar kech ochiq, fikr-mulohazalar samimiy, kampus esa ilhom beradi. Ijodiy yo‘limni shu yerda topdim.
+                </blockquote>
+                <footer class="testimonial-card__person">
+                  <img src="assets/images/avatar-4.jpg" alt="" width="96" height="96" />
+                  <div>
+                    <cite class="testimonial-card__name">Aziza K.</cite>
+                    <span class="testimonial-card__programme">Tasviriy san’at</span>
+                  </div>
+                </footer>
+              </article>
+
+              <!-- Testimonial 5 -->
+              <article class="testimonial-card">
+                <div class="testimonial-card__top">
+                  <span class="testimonial-card__mark" aria-hidden="true">&ldquo;</span>
+                  <div class="stars" role="img" aria-label="5 yulduzdan 5 baho">
+                    <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+                  </div>
+                </div>
+                <blockquote class="testimonial-card__quote">
+                  Turli joylardan kelgan talabalar bilan o‘qish — eng yaxshi til darsi. Har kuni yangi narsa o‘rganasiz.
+                </blockquote>
+                <footer class="testimonial-card__person">
+                  <img src="assets/images/avatar-5.jpg" alt="" width="96" height="96" />
+                  <div>
+                    <cite class="testimonial-card__name">Sevara T.</cite>
+                    <span class="testimonial-card__programme">Til va adabiyot</span>
+                  </div>
+                </footer>
+              </article>
+
+              <!-- Testimonial 6 -->
+              <article class="testimonial-card">
+                <div class="testimonial-card__top">
+                  <span class="testimonial-card__mark" aria-hidden="true">&ldquo;</span>
+                  <div class="stars" role="img" aria-label="5 yulduzdan 5 baho">
+                    <span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span><span aria-hidden="true">★</span>
+                  </div>
+                </div>
+                <blockquote class="testimonial-card__quote">
+                  Ilmiy tadqiqot imkoniyatlari birinchi kursdan boshlandi. Bitirguncha ilmiy maqolaga hammuallif bo‘ldim.
+                </blockquote>
+                <footer class="testimonial-card__person">
+                  <img src="assets/images/avatar-6.jpg" alt="" width="96" height="96" />
+                  <div>
+                    <cite class="testimonial-card__name">Bobur M.</cite>
+                    <span class="testimonial-card__programme">Fan va texnologiya</span>
+                  </div>
+                </footer>
+              </article>
+            </div>
+          </div>
+
+          <!-- Pagination dots are generated by JavaScript -->
+          <div class="slider-dots" role="group" data-slider-dots aria-label="Fikrlar sahifasini tanlang"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SPECIAL OFFER BANNER
+    ============================================================= -->
+    <section class="section offer" id="apply" aria-labelledby="offer-title">
+      <div class="container">
+        <div class="offer__panel reveal">
+          <span class="offer__ring offer__ring--one" aria-hidden="true"></span>
+          <span class="offer__ring offer__ring--two" aria-hidden="true"></span>
+
+          <div class="offer__content">
+            <p class="eyebrow eyebrow--gold">
+              <span class="eyebrow__line" aria-hidden="true"></span>
+              Qabul bo‘yicha maxsus taklif
+            </p>
+
+            <h2 class="offer__title" id="offer-title">
+              Hoziroq ro‘yxatdan o‘ting va <em>maxsus imtiyozlarga</em> ega bo‘ling
+            </h2>
+
+            <p class="offer__copy">
+              Diplomga erishish yo‘lidagi birinchi qadamni qo‘ying. 2026/2027 o‘quv yili uchun hujjat topshiring, grant, yotoqxona va qabul bo‘yicha shaxsiy maslahatga ega bo‘ling.
+            </p>
+
+            <div class="offer__actions">
+              <a class="btn btn--gold" href="#register">
+                Hoziroq qo‘shiling
+                <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a class="btn btn--outline-light" href="tel:+998740000000">Maslahatchi bilan bog‘lanish</a>
+            </div>
+
+            <p class="offer__note">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6" />
+                <path d="M12 11v5M12 8h.01" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+              Imtiyozlar cheklangan va ro‘yxatdan o‘tish tartibida beriladi.
+            </p>
+          </div>
+
+          <aside class="offer__card" aria-label="Grant paketi">
+            <span class="offer__card-kicker">2026/2027 grant paketi</span>
+            <p class="offer__card-value"><span>Gacha</span> 50<small>%</small></p>
+            <p class="offer__card-copy">A’lo natija ko‘rsatgan abituriyentlar uchun kontrakt chegirmasi.</p>
+
+            <ul class="offer__perks">
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Arizani bepul ko‘rib chiqish
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Yotoqxonadan ustuvor joy
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Shaxsiy qabul maslahatchisi
+              </li>
+            </ul>
+
+            <div class="offer__card-footer">
+              <span class="offer__card-dot" aria-hidden="true"></span>
+              Hujjat qabuli 30-sentabr 2026 gacha
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- RO'YXATDAN O'TISH -->
+    <section class="section register" id="register" aria-labelledby="register-title">
+      <div class="container">
+        <div class="register__panel reveal">
+          <p class="eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>Onlayn qabul</p>
+          <h2 class="section-title" id="register-title">Abituriyent <em>ro‘yxatdan o‘tish</em> formasi</h2>
+          <p class="section-copy">Quyidagi ma’lumotlarni to‘ldiring — qabul komissiyasi siz bilan tez orada bog‘lanadi.</p>
+          <form class="reg-form" id="register-form" novalidate>
+            <label>Ism<input name="ism" type="text" required autocomplete="given-name" /></label>
+            <label>Familiya<input name="familiya" type="text" required autocomplete="family-name" /></label>
+            <label>Telefon raqam<input name="tel" type="tel" required placeholder="+998 90 123 45 67" autocomplete="tel" /></label>
+            <label>Elektron pochta<input name="email" type="email" required autocomplete="email" /></label>
+            <label>Tug‘ilgan sana<input name="sana" type="date" required /></label>
+            <label>Yo‘nalish
+              <select name="yonalish" required>
+                <option value="">Tanlang…</option>
+                <option>Muhandislik</option><option>Psixologiya</option><option>Tasviriy san’at</option>
+                <option>Til va adabiyot</option><option>Buxgalteriya hisobi</option><option>Fan va texnologiya</option>
+              </select>
+            </label>
+            <label>Ta’lim shakli
+              <select name="shakl" required>
+                <option value="">Tanlang…</option><option>Kunduzgi</option><option>Sirtqi</option><option>Kechki</option>
+              </select>
+            </label>
+            <label>Parol<input name="parol" type="password" required minlength="6" autocomplete="new-password" /></label>
+            <p class="reg-form__msg" id="register-msg" role="status" aria-live="polite"></p>
+            <button class="btn btn--primary" type="submit">Ro‘yxatdan o‘tish</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================= -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- Branding -->
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="#home" aria-label="Qo‘qon universiteti Andijon filiali — bosh sahifa">
+            <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <path class="brand__shield" d="M24 2.75 43.25 9.7v13.1c0 10.6-7.9 18.5-19.25 22.45C12.65 41.3 4.75 33.4 4.75 22.8V9.7L24 2.75Z" fill="currentColor" />
+              <path class="brand__star" d="m24 12.3 2.76 5.6 6.18.9-4.47 4.36 1.06 6.16L24 26.4l-5.53 2.92 1.06-6.16-4.47-4.36 6.18-.9L24 12.3Z" fill="#D9B26A" />
+            </svg>
+            <span class="brand__text">
+              <span class="brand__name">Qo‘qon universiteti</span>
+              <span class="brand__sub">Andijon filiali</span>
+            </span>
+          </a>
+
+          <p class="footer__about">
+            Andijon shahridagi Qo‘qon universiteti filiali — yoshlarni bilim, mehr va jasorat bilan yetuk mutaxassis qilib tarbiyalaydi.
+          </p>
+
+          <ul class="socials" aria-label="Social media">
+            <li>
+              <a href="#" aria-label="Qo‘qon universiteti Andijon filiali: Facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3V2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Qo‘qon universiteti Andijon filiali: Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6" />
+                  <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Qo‘qon universiteti Andijon filiali: X">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.4l-5.8-7.58-6.63 7.58H.48l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Z" fill="currentColor" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Qo‘qon universiteti Andijon filiali: LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6ZM6 9H2v12h4V9ZM4 6a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Tezkor havolalar -->
+        <nav class="footer__col" aria-label="Tezkor havolalar">
+          <h3 class="footer__heading">Tezkor havolalar</h3>
+          <ul class="footer__links">
+            <li><a href="#home">Bosh sahifa</a></li>
+            <li><a href="#about">Biz haqimizda</a></li>
+            <li><a href="#universities">Yo‘nalishlar</a></li>
+            <li><a href="#testimonials">Talabalar fikri</a></li>
+          </ul>
+        </nav>
+
+        <!-- Pages -->
+        <nav class="footer__col" aria-label="Sahifalar">
+          <h3 class="footer__heading">Sahifalar</h3>
+          <ul class="footer__links">
+            <li><a href="#register">Ro‘yxatdan o‘tish</a></li>
+            <li><a href="#register">Qabul</a></li>
+            <li><a href="#register">Grantlar</a></li>
+            <li><a href="#about">Kampus hayoti</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contact -->
+        <div class="footer__col footer__contact">
+          <h3 class="footer__heading">Aloqa</h3>
+          <address>
+            <p>Qo‘qon universiteti Andijon filiali<br />Andijon shahri, O‘zbekiston</p>
+            <p>
+              <a href="tel:+998740000000">+998 74 000 00 00</a><br />
+              <a href="mailto:qabul@kokanduni-andijon.uz">qabul@kokanduni-andijon.uz</a>
+            </p>
+          </address>
+          <a class="footer__apply" href="#register">
+            Arizani boshlash
+            <svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span data-year>2026</span> Qo‘qon universiteti Andijon filiali. Barcha huquqlar himoyalangan. Muallif: <strong>Zokirjonov Asadbek</strong>.</p>
+        <ul class="footer__legal">
+          <li><a href="#">Maxfiylik siyosati</a></li>
+          <li><a href="#">Foydalanish shartlari</a></li>
+          <li><a href="#top">Yuqoriga ↑</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- If the script fails to load, drop the JS flag so all content stays visible -->
+  <script src="js/script.js" defer onerror="document.documentElement.classList.remove('js')"></script>
+</body>
+</html>
